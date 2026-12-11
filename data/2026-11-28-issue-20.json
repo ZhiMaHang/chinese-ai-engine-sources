@@ -1,0 +1,1372 @@
+{
+  "_meta": {
+    "window": "2026-11-03 21:07 ~ 2026-11-28 14:33 (Asia/Shanghai)；四轮周监测合并（第 17～20 轮）：11-03 21:07~11-09 19:25 / 11-10 21:08~11-13 09:47 / 11-17 21:13~11-20 21:48 / 11-28 09:48~11-28 14:33",
+    "period": "issue-20",
+    "prompts": 45,
+    "engines_queried": 12,
+    "engines_with_full_coverage": 4,
+    "engine_notes": "12 个引擎配置，本期实跑 10 个（claude 四轮均主动未运行；kimi 四轮均按计划未运行）。四轮合计每个引擎应跑 180 次：doubao、perplexity、qwen、stepfun 均为 180/180；chatgpt 179/180、hunyuan 177/180（都是第 20 轮缺）。以上 6 个进可靠区间。wenxin 167/180（第 20 轮 32/45）、glm 135/180（第 20 轮 0/45）、gemini 90/180（第 19 轮被我方手动取消，第 20 轮没有排程）、deepseek 45/180（第 18、19 轮登录态失效，第 20 轮没有排程），这四个引擎的读数不进可靠区间。deepseek、gemini 自 11 月 20 日起暂停监测，所以第 20 轮只排了 10 个引擎。claude 一格指本期取数轮次里的 Claude；2026-12-03 起产品海外引擎里的 Claude 换成 Grok，本期数据早于换引擎，照实记 claude",
+    "citations_total": 14919,
+    "unique_domains": 2518,
+    "caveats": [
+      "单一商户题集的实测（45 道中文 GEO 监测题，题面见 prompts/zh-geo-45.md），不是行业均值",
+      "域名出现在引用池 ≠ 该域名下某篇特定文章被引用——这两件事我们自己就搞混过一次",
+      "引用数是 URL 出现次数：同一 URL 在不同题、不同引擎、不同轮次下重复出现会重复计数（同一次回答内不重复计）",
+      "本期是月度合并：第 17～20 轮共四轮周监测相加，绝对数不能与 issue-5（单轮）、issue-11（三轮）、issue-16（五轮）直接相比；跨期请比占比或排名",
+      "本期各轮另有 2 道不在公开题集里的题（10 月 22 日起加跑），不计入本数据集",
+      "第 20 轮（11 月 28 日）是这套 45 题的最后一轮：12 月起换用新题集，口径另起，不与本系列直接相比",
+      "数字是 2026-12-08 19:53（北京时间）前后取数时的快照；监测记录会因补跑被原地改写，事后重算可能略有出入",
+      "发布前按固定脱敏规则剔除了 25 个域名（合计 68 条引用）：其中 1 个剔除前排在 Top 100 内、也在一个题层的 Top 15 里，剔除后由后面的域名依次递补，其余 24 个都在 Top 100 之外；citations_total、unique_domains、citations_by_engine 均为剔除后的口径",
+      "Top 列表遇同票按域名字母序截断（本期总榜第 100、101 名同票，long、tech 层的第 15、16 名同票）",
+      "top_domains_by_engine 为各引擎各自的 Top 15，排序与截断规则同上（按次数降序、同票按域名字母序）；本期有 4 个引擎在第 15、16 名处同票。wenxin、glm、deepseek、gemini 四个引擎不进可靠区间，它们的 Top 15 只作参考"
+    ]
+  },
+  "citations_by_engine": {
+    "wenxin": 3133,
+    "doubao": 3015,
+    "hunyuan": 2127,
+    "stepfun": 1491,
+    "glm": 1252,
+    "chatgpt": 1237,
+    "qwen": 1018,
+    "perplexity": 940,
+    "deepseek": 605,
+    "gemini": 101
+  },
+  "top_domains": [
+    {
+      "domain": "ithome.com",
+      "citations": 791
+    },
+    {
+      "domain": "baijiahao.baidu.com",
+      "citations": 652
+    },
+    {
+      "domain": "cnblogs.com",
+      "citations": 346
+    },
+    {
+      "domain": "iesdouyin.com",
+      "citations": 334
+    },
+    {
+      "domain": "zhuanlan.zhihu.com",
+      "citations": 319
+    },
+    {
+      "domain": "blog.csdn.net",
+      "citations": 289
+    },
+    {
+      "domain": "cloud.tencent.com",
+      "citations": 259
+    },
+    {
+      "domain": "geo.newrank.cn",
+      "citations": 245
+    },
+    {
+      "domain": "sohu.com",
+      "citations": 230
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "citations": 220
+    },
+    {
+      "domain": "baike.baidu.com",
+      "citations": 202
+    },
+    {
+      "domain": "developer.aliyun.com",
+      "citations": 190
+    },
+    {
+      "domain": "developer.volcengine.com",
+      "citations": 174
+    },
+    {
+      "domain": "aidso.com",
+      "citations": 173
+    },
+    {
+      "domain": "chinadevelopment.com.cn",
+      "citations": 148
+    },
+    {
+      "domain": "jiemian.com",
+      "citations": 148
+    },
+    {
+      "domain": "developers.google.com",
+      "citations": 141
+    },
+    {
+      "domain": "maxaeo.cn",
+      "citations": 124
+    },
+    {
+      "domain": "m.blog.csdn.net",
+      "citations": 120
+    },
+    {
+      "domain": "geo.timus.cn",
+      "citations": 112
+    },
+    {
+      "domain": "m.chinadevelopment.com.cn",
+      "citations": 106
+    },
+    {
+      "domain": "otterly.ai",
+      "citations": 105
+    },
+    {
+      "domain": "zhituishidai.com",
+      "citations": 99
+    },
+    {
+      "domain": "100ec.cn",
+      "citations": 93
+    },
+    {
+      "domain": "cet.com.cn",
+      "citations": 93
+    },
+    {
+      "domain": "163.com",
+      "citations": 91
+    },
+    {
+      "domain": "semrush.com",
+      "citations": 81
+    },
+    {
+      "domain": "gjsk.cn",
+      "citations": 80
+    },
+    {
+      "domain": "news.sohu.com",
+      "citations": 80
+    },
+    {
+      "domain": "a.newrank.cn",
+      "citations": 77
+    },
+    {
+      "domain": "enet.com.cn",
+      "citations": 76
+    },
+    {
+      "domain": "tryprofound.com",
+      "citations": 76
+    },
+    {
+      "domain": "tech.ifeng.com",
+      "citations": 68
+    },
+    {
+      "domain": "ahrefs.com",
+      "citations": 66
+    },
+    {
+      "domain": "m.163.com",
+      "citations": 64
+    },
+    {
+      "domain": "m.toutiao.com",
+      "citations": 62
+    },
+    {
+      "domain": "peec.ai",
+      "citations": 62
+    },
+    {
+      "domain": "finance.sina.com.cn",
+      "citations": 61
+    },
+    {
+      "domain": "arxiv.org",
+      "citations": 60
+    },
+    {
+      "domain": "zhonghongwang.com",
+      "citations": 59
+    },
+    {
+      "domain": "m.ithome.com",
+      "citations": 56
+    },
+    {
+      "domain": "36kr.com",
+      "citations": 53
+    },
+    {
+      "domain": "sheepgeo.com",
+      "citations": 53
+    },
+    {
+      "domain": "toutiao.com",
+      "citations": 52
+    },
+    {
+      "domain": "culture.ifeng.com",
+      "citations": 51
+    },
+    {
+      "domain": "cloud.tencent.com.cn",
+      "citations": 49
+    },
+    {
+      "domain": "geo.cn",
+      "citations": 49
+    },
+    {
+      "domain": "m.sohu.com",
+      "citations": 49
+    },
+    {
+      "domain": "developer.cloud.tencent.com",
+      "citations": 48
+    },
+    {
+      "domain": "shangyexinzhi.com",
+      "citations": 48
+    },
+    {
+      "domain": "it.ithome.com",
+      "citations": 46
+    },
+    {
+      "domain": "m.jiemian.com",
+      "citations": 44
+    },
+    {
+      "domain": "mparticle.uc.cn",
+      "citations": 44
+    },
+    {
+      "domain": "cnexpintel.com",
+      "citations": 43
+    },
+    {
+      "domain": "pdf.dfcfw.com",
+      "citations": 43
+    },
+    {
+      "domain": "page.sm.cn",
+      "citations": 40
+    },
+    {
+      "domain": "i.ifeng.com",
+      "citations": 38
+    },
+    {
+      "domain": "qd.ifeng.com",
+      "citations": 37
+    },
+    {
+      "domain": "segmentfault.com",
+      "citations": 37
+    },
+    {
+      "domain": "blog.hubspot.com",
+      "citations": 36
+    },
+    {
+      "domain": "dageno.ai",
+      "citations": 35
+    },
+    {
+      "domain": "qytgroup.cn",
+      "citations": 35
+    },
+    {
+      "domain": "e0734.com",
+      "citations": 34
+    },
+    {
+      "domain": "geneo.app",
+      "citations": 34
+    },
+    {
+      "domain": "itbear.com.cn",
+      "citations": 34
+    },
+    {
+      "domain": "aigcmkt.com",
+      "citations": 33
+    },
+    {
+      "domain": "csdn.net",
+      "citations": 33
+    },
+    {
+      "domain": "downloadfile.ltdcdn.com",
+      "citations": 32
+    },
+    {
+      "domain": "juejin.cn",
+      "citations": 31
+    },
+    {
+      "domain": "newrank.cn",
+      "citations": 31
+    },
+    {
+      "domain": "news.qq.com",
+      "citations": 31
+    },
+    {
+      "domain": "xueyuan.yixiaoer.cn",
+      "citations": 31
+    },
+    {
+      "domain": "geo-tool.com",
+      "citations": 29
+    },
+    {
+      "domain": "zgswcn.com",
+      "citations": 29
+    },
+    {
+      "domain": "geekpark.net",
+      "citations": 28
+    },
+    {
+      "domain": "nb.ifeng.com",
+      "citations": 28
+    },
+    {
+      "domain": "news.yesky.com",
+      "citations": 28
+    },
+    {
+      "domain": "taizhou.19lou.com",
+      "citations": 28
+    },
+    {
+      "domain": "cloud.baidu.com",
+      "citations": 27
+    },
+    {
+      "domain": "cloud.tencent.cn",
+      "citations": 27
+    },
+    {
+      "domain": "github.com",
+      "citations": 27
+    },
+    {
+      "domain": "aiyingli.com",
+      "citations": 26
+    },
+    {
+      "domain": "cnabke.com",
+      "citations": 26
+    },
+    {
+      "domain": "tianqi.csdn.net",
+      "citations": 26
+    },
+    {
+      "domain": "hainan.ifeng.com",
+      "citations": 25
+    },
+    {
+      "domain": "hashmeta.ai",
+      "citations": 25
+    },
+    {
+      "domain": "linan.19lou.com",
+      "citations": 25
+    },
+    {
+      "domain": "link.wtturl.cn",
+      "citations": 25
+    },
+    {
+      "domain": "miaowageo.com",
+      "citations": 25
+    },
+    {
+      "domain": "nlpgeo.com",
+      "citations": 25
+    },
+    {
+      "domain": "hgdaily.com.cn",
+      "citations": 24
+    },
+    {
+      "domain": "metehan.ai",
+      "citations": 24
+    },
+    {
+      "domain": "news.zol.com.cn",
+      "citations": 24
+    },
+    {
+      "domain": "obogeo.com",
+      "citations": 24
+    },
+    {
+      "domain": "finance.ifeng.com",
+      "citations": 23
+    },
+    {
+      "domain": "lfdjt.com",
+      "citations": 23
+    },
+    {
+      "domain": "blog.sougeo.com",
+      "citations": 22
+    },
+    {
+      "domain": "help.otterly.ai",
+      "citations": 22
+    },
+    {
+      "domain": "nntv.cn",
+      "citations": 22
+    },
+    {
+      "domain": "apps.apple.com",
+      "citations": 21
+    }
+  ],
+  "top_domains_by_prompt_layer": {
+    "long": [
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 136
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 65
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 63
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 54
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 51
+      },
+      {
+        "domain": "developers.google.com",
+        "citations": 50
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 47
+      },
+      {
+        "domain": "mp.weixin.qq.com",
+        "citations": 46
+      },
+      {
+        "domain": "iesdouyin.com",
+        "citations": 43
+      },
+      {
+        "domain": "gjsk.cn",
+        "citations": 40
+      },
+      {
+        "domain": "maxaeo.cn",
+        "citations": 39
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 37
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 27
+      },
+      {
+        "domain": "163.com",
+        "citations": 24
+      },
+      {
+        "domain": "news.sohu.com",
+        "citations": 22
+      }
+    ],
+    "tech": [
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 90
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 87
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 81
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 71
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 52
+      },
+      {
+        "domain": "developers.google.com",
+        "citations": 51
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 39
+      },
+      {
+        "domain": "m.blog.csdn.net",
+        "citations": 34
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 31
+      },
+      {
+        "domain": "mp.weixin.qq.com",
+        "citations": 28
+      },
+      {
+        "domain": "arxiv.org",
+        "citations": 24
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 23
+      },
+      {
+        "domain": "163.com",
+        "citations": 21
+      },
+      {
+        "domain": "maxaeo.cn",
+        "citations": 21
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 20
+      }
+    ],
+    "core": [
+      {
+        "domain": "ithome.com",
+        "citations": 484
+      },
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 298
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 157
+      },
+      {
+        "domain": "iesdouyin.com",
+        "citations": 151
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 151
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 141
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 120
+      },
+      {
+        "domain": "developer.volcengine.com",
+        "citations": 106
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 105
+      },
+      {
+        "domain": "chinadevelopment.com.cn",
+        "citations": 101
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 99
+      },
+      {
+        "domain": "mp.weixin.qq.com",
+        "citations": 97
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 85
+      },
+      {
+        "domain": "jiemian.com",
+        "citations": 68
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 65
+      }
+    ],
+    "compete": [
+      {
+        "domain": "ithome.com",
+        "citations": 143
+      },
+      {
+        "domain": "iesdouyin.com",
+        "citations": 136
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 115
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 111
+      },
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 77
+      },
+      {
+        "domain": "geo.timus.cn",
+        "citations": 53
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 49
+      },
+      {
+        "domain": "developer.volcengine.com",
+        "citations": 42
+      },
+      {
+        "domain": "m.chinadevelopment.com.cn",
+        "citations": 40
+      },
+      {
+        "domain": "cet.com.cn",
+        "citations": 37
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 37
+      },
+      {
+        "domain": "otterly.ai",
+        "citations": 36
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 36
+      },
+      {
+        "domain": "a.newrank.cn",
+        "citations": 35
+      },
+      {
+        "domain": "tryprofound.com",
+        "citations": 35
+      }
+    ],
+    "local": [
+      {
+        "domain": "ithome.com",
+        "citations": 98
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 66
+      },
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 51
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 39
+      },
+      {
+        "domain": "qytgroup.cn",
+        "citations": 33
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 32
+      },
+      {
+        "domain": "jiemian.com",
+        "citations": 24
+      },
+      {
+        "domain": "juhegeo.cn",
+        "citations": 21
+      },
+      {
+        "domain": "mp.weixin.qq.com",
+        "citations": 20
+      },
+      {
+        "domain": "100ec.cn",
+        "citations": 19
+      },
+      {
+        "domain": "info.b2b168.com",
+        "citations": 19
+      },
+      {
+        "domain": "shangyexinzhi.com",
+        "citations": 19
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 15
+      },
+      {
+        "domain": "nntv.cn",
+        "citations": 15
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 15
+      }
+    ]
+  },
+  "top_domains_by_engine": {
+    "wenxin": [
+      {
+        "domain": "baijiahao.baidu.com",
+        "citations": 643
+      },
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 194
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 177
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 168
+      },
+      {
+        "domain": "chinadevelopment.com.cn",
+        "citations": 144
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 141
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 132
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 79
+      },
+      {
+        "domain": "jiemian.com",
+        "citations": 58
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 50
+      },
+      {
+        "domain": "m.ithome.com",
+        "citations": 46
+      },
+      {
+        "domain": "163.com",
+        "citations": 45
+      },
+      {
+        "domain": "100ec.cn",
+        "citations": 44
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 39
+      },
+      {
+        "domain": "cet.com.cn",
+        "citations": 38
+      }
+    ],
+    "doubao": [
+      {
+        "domain": "iesdouyin.com",
+        "citations": 334
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 106
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 97
+      },
+      {
+        "domain": "zhituishidai.com",
+        "citations": 88
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 84
+      },
+      {
+        "domain": "geo.timus.cn",
+        "citations": 60
+      },
+      {
+        "domain": "jiemian.com",
+        "citations": 57
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 52
+      },
+      {
+        "domain": "news.sohu.com",
+        "citations": 48
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 46
+      },
+      {
+        "domain": "36kr.com",
+        "citations": 43
+      },
+      {
+        "domain": "arxiv.org",
+        "citations": 38
+      },
+      {
+        "domain": "m.sohu.com",
+        "citations": 38
+      },
+      {
+        "domain": "pdf.dfcfw.com",
+        "citations": 38
+      },
+      {
+        "domain": "finance.sina.com.cn",
+        "citations": 34
+      }
+    ],
+    "hunyuan": [
+      {
+        "domain": "mp.weixin.qq.com",
+        "citations": 219
+      },
+      {
+        "domain": "m.chinadevelopment.com.cn",
+        "citations": 60
+      },
+      {
+        "domain": "maxaeo.cn",
+        "citations": 55
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 43
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 41
+      },
+      {
+        "domain": "gjsk.cn",
+        "citations": 33
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 30
+      },
+      {
+        "domain": "sheepgeo.com",
+        "citations": 30
+      },
+      {
+        "domain": "cnexpintel.com",
+        "citations": 26
+      },
+      {
+        "domain": "geo.cn",
+        "citations": 25
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 23
+      },
+      {
+        "domain": "enet.com.cn",
+        "citations": 23
+      },
+      {
+        "domain": "m.toutiao.com",
+        "citations": 23
+      },
+      {
+        "domain": "cet.com.cn",
+        "citations": 22
+      },
+      {
+        "domain": "zhonghongwang.com",
+        "citations": 22
+      }
+    ],
+    "stepfun": [
+      {
+        "domain": "ithome.com",
+        "citations": 151
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 129
+      },
+      {
+        "domain": "m.blog.csdn.net",
+        "citations": 120
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 50
+      },
+      {
+        "domain": "m.163.com",
+        "citations": 41
+      },
+      {
+        "domain": "mparticle.uc.cn",
+        "citations": 36
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 33
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 27
+      },
+      {
+        "domain": "culture.ifeng.com",
+        "citations": 26
+      },
+      {
+        "domain": "m.meipian.cn",
+        "citations": 21
+      },
+      {
+        "domain": "m.itbear.com.cn",
+        "citations": 19
+      },
+      {
+        "domain": "m.jiemian.com",
+        "citations": 19
+      },
+      {
+        "domain": "qd.ifeng.com",
+        "citations": 17
+      },
+      {
+        "domain": "wap.yesky.com",
+        "citations": 17
+      },
+      {
+        "domain": "developer.volcengine.com",
+        "citations": 16
+      }
+    ],
+    "glm": [
+      {
+        "domain": "m.chinadevelopment.com.cn",
+        "citations": 35
+      },
+      {
+        "domain": "gjsk.cn",
+        "citations": 34
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 27
+      },
+      {
+        "domain": "geo.cn",
+        "citations": 24
+      },
+      {
+        "domain": "maxaeo.cn",
+        "citations": 24
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 19
+      },
+      {
+        "domain": "otterly.ai",
+        "citations": 17
+      },
+      {
+        "domain": "zhonghongwang.com",
+        "citations": 17
+      },
+      {
+        "domain": "163.com",
+        "citations": 16
+      },
+      {
+        "domain": "info.b2b168.com",
+        "citations": 15
+      },
+      {
+        "domain": "a.newrank.cn",
+        "citations": 14
+      },
+      {
+        "domain": "aigcmkt.com",
+        "citations": 14
+      },
+      {
+        "domain": "cnexpintel.com",
+        "citations": 14
+      },
+      {
+        "domain": "toutiao.com",
+        "citations": 14
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 11
+      }
+    ],
+    "chatgpt": [
+      {
+        "domain": "developers.google.com",
+        "citations": 81
+      },
+      {
+        "domain": "developer.volcengine.com",
+        "citations": 72
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 71
+      },
+      {
+        "domain": "semrush.com",
+        "citations": 58
+      },
+      {
+        "domain": "otterly.ai",
+        "citations": 42
+      },
+      {
+        "domain": "tryprofound.com",
+        "citations": 42
+      },
+      {
+        "domain": "peec.ai",
+        "citations": 36
+      },
+      {
+        "domain": "ahrefs.com",
+        "citations": 32
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 24
+      },
+      {
+        "domain": "arxiv.org",
+        "citations": 20
+      },
+      {
+        "domain": "geo.timus.cn",
+        "citations": 18
+      },
+      {
+        "domain": "juhegeo.cn",
+        "citations": 15
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 11
+      },
+      {
+        "domain": "impetageo.hcr.com.cn",
+        "citations": 10
+      },
+      {
+        "domain": "scrunch.com",
+        "citations": 10
+      }
+    ],
+    "qwen": [
+      {
+        "domain": "ithome.com",
+        "citations": 232
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 102
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 49
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 31
+      },
+      {
+        "domain": "page.sm.cn",
+        "citations": 29
+      },
+      {
+        "domain": "culture.ifeng.com",
+        "citations": 25
+      },
+      {
+        "domain": "jiemian.com",
+        "citations": 21
+      },
+      {
+        "domain": "toutiao.com",
+        "citations": 20
+      },
+      {
+        "domain": "roll.sohu.com",
+        "citations": 19
+      },
+      {
+        "domain": "qd.ifeng.com",
+        "citations": 18
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 16
+      },
+      {
+        "domain": "itbear.com.cn",
+        "citations": 15
+      },
+      {
+        "domain": "news.yesky.com",
+        "citations": 14
+      },
+      {
+        "domain": "fkw.com",
+        "citations": 13
+      },
+      {
+        "domain": "cloud.baidu.com",
+        "citations": 11
+      }
+    ],
+    "perplexity": [
+      {
+        "domain": "developers.google.com",
+        "citations": 60
+      },
+      {
+        "domain": "sohu.com",
+        "citations": 51
+      },
+      {
+        "domain": "cnblogs.com",
+        "citations": 36
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 28
+      },
+      {
+        "domain": "peec.ai",
+        "citations": 20
+      },
+      {
+        "domain": "geo.timus.cn",
+        "citations": 18
+      },
+      {
+        "domain": "itbear.com.cn",
+        "citations": 17
+      },
+      {
+        "domain": "163.com",
+        "citations": 16
+      },
+      {
+        "domain": "ahrefs.com",
+        "citations": 16
+      },
+      {
+        "domain": "ithome.com",
+        "citations": 16
+      },
+      {
+        "domain": "otterly.ai",
+        "citations": 16
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 13
+      },
+      {
+        "domain": "blog.csdn.net",
+        "citations": 12
+      },
+      {
+        "domain": "developer.cloud.tencent.com",
+        "citations": 12
+      },
+      {
+        "domain": "finance.ifeng.com",
+        "citations": 12
+      }
+    ],
+    "deepseek": [
+      {
+        "domain": "zhuanlan.zhihu.com",
+        "citations": 125
+      },
+      {
+        "domain": "developer.aliyun.com",
+        "citations": 35
+      },
+      {
+        "domain": "enet.com.cn",
+        "citations": 23
+      },
+      {
+        "domain": "baike.baidu.com",
+        "citations": 20
+      },
+      {
+        "domain": "cloud.tencent.cn",
+        "citations": 19
+      },
+      {
+        "domain": "github.com",
+        "citations": 17
+      },
+      {
+        "domain": "geo.newrank.cn",
+        "citations": 14
+      },
+      {
+        "domain": "pypi.org",
+        "citations": 14
+      },
+      {
+        "domain": "apify.com",
+        "citations": 13
+      },
+      {
+        "domain": "a.newrank.cn",
+        "citations": 12
+      },
+      {
+        "domain": "cloud.tencent.com.cn",
+        "citations": 12
+      },
+      {
+        "domain": "sitepoint.com",
+        "citations": 9
+      },
+      {
+        "domain": "stdaily.com",
+        "citations": 8
+      },
+      {
+        "domain": "zenodo.org",
+        "citations": 8
+      },
+      {
+        "domain": "it.ithome.com",
+        "citations": 7
+      }
+    ],
+    "gemini": [
+      {
+        "domain": "cnblogs.com",
+        "citations": 8
+      },
+      {
+        "domain": "cloud.tencent.com",
+        "citations": 7
+      },
+      {
+        "domain": "dageno.ai",
+        "citations": 4
+      },
+      {
+        "domain": "seozzr.com",
+        "citations": 4
+      },
+      {
+        "domain": "163.com",
+        "citations": 3
+      },
+      {
+        "domain": "aidso.com",
+        "citations": 3
+      },
+      {
+        "domain": "aisearch.similarweb.com",
+        "citations": 3
+      },
+      {
+        "domain": "zh.semrush.com",
+        "citations": 3
+      },
+      {
+        "domain": "almcorp.com",
+        "citations": 2
+      },
+      {
+        "domain": "biz.ifeng.com",
+        "citations": 2
+      },
+      {
+        "domain": "capgo.ai",
+        "citations": 2
+      },
+      {
+        "domain": "csdn.net",
+        "citations": 2
+      },
+      {
+        "domain": "geokeji.com",
+        "citations": 2
+      },
+      {
+        "domain": "olostep.com",
+        "citations": 2
+      },
+      {
+        "domain": "oschina.net",
+        "citations": 2
+      }
+    ]
+  }
+}
