@@ -11,6 +11,16 @@
 | `data/` | 每期的**引用池快照**：被引域名及次数 |
 | `scripts/` | 处理引用数据的脚本，含一个专门用来避免误判的工具 |
 
+### 在线页面与配套免费工具
+
+| 资源 | 链接 | 说明 |
+|---|---|---|
+| 公开数据与月榜汇总 | [zhimahang.com/data/](https://zhimahang.com/data/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=data) | 自家 GEO 实验、引用源月榜与日志实测 |
+| 12 个 AI 引擎分引擎页 | [zhimahang.com/engines/](https://zhimahang.com/engines/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=engines) | 各引擎实测引用的信源分布与差异 |
+| 10 个内容平台位次页 | [zhimahang.com/platforms/](https://zhimahang.com/platforms/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=platforms) | 百家号、抖音、CSDN、知乎等 10 个平台实测位次 |
+| AI 爬虫放行自查工具 | [zhimahang.com/tools/ai-crawler-check/](https://zhimahang.com/tools/ai-crawler-check/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=crawler_check) | 粘贴 `robots.txt`，浏览器本地核验 14 个抓取器是否放行 |
+| GEO 资料模板（CSV） | [zhimahang.com/resources/](https://zhimahang.com/resources/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=resources) | 题库模板、周报样例、发布登记与整改清单模板 |
+
 ---
 
 ## 本期（issue-20 · 2026 年 11 月月度合并）· 这套 45 题的最后一期
@@ -178,8 +188,11 @@ issue-5 至 issue-20 这几份文件留在 `data/` 里，不再改动。
 
 ## 关于数据来源
 
-数据来自「引见 YinJen」（[zhimahang.com](https://zhimahang.com)）的自监测——
-我们做中文 AI 引擎的可见度监测，拿自家品牌当第一个样本，把过程和数据公开。
+数据来自苏州智码航科技有限公司旗下「[引见 YinJen](https://zhimahang.com/tools/yinjen/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=yinjen)」（[zhimahang.com](https://zhimahang.com/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=home)）的生产环境自监测——
+我们做覆盖 12 个 AI 引擎的中文品牌可见度监测，拿自家品牌当第一个样本，把过程和数据原样公开。
+
+- 在线查看汇总与历史实测：[公开数据页](https://zhimahang.com/data/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=data_footer)
+- 测自家品牌在 12 个 AI 引擎里的提及与引用：[免费检测（48 小时出报告）](https://zhimahang.com/geo-check/?utm_source=github&utm_medium=readme&utm_campaign=ai_sources&utm_content=geo_check)
 
 ## License
 
